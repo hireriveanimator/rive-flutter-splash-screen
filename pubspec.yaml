@@ -14,5 +14,5 @@ dependencies:
 flutter:
   uses-material-design: true
   assets:
-    # Add your own splash.riv here (see the README for how to set it up).
-    - assets/splash.riv
+    # Put your splash.riv in this folder (see the README for how to set it up).
+    - assets/
