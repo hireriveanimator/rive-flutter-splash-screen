@@ -1,0 +1,18 @@
+name: rive_flutter_splash_screen
+description: A Rive splash screen for Flutter that waits for your app, driven by Rive Data Binding.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  rive: ^0.14.11
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Add your own splash.riv here (see the README for how to set it up).
+    - assets/splash.riv
